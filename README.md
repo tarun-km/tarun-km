@@ -11,7 +11,30 @@
 
 I take products from the first sketch to the release: the interface, the Android and desktop apps, the backend, the models and the hardware. Right now I'm releasing open-source accessibility software for India, and building tools at Hydris for the people who run water treatment plants.
 
-<!-- film -->
+## Meet me in two minutes
+
+<!-- film:start -->
+
+https://github.com/user-attachments/assets/bcc1fbe1-15cb-446d-a99e-eb0a0ff57a16
+
+<!-- film:end -->
+
+<details>
+<summary>Read the film instead</summary>
+
+Tarun’s favourite hackathon photo? The one where his team came second. Look past the trophy. Remember those faces. This is Tarun KM, a multidisciplinary engineer from Chennai. And that little boy behind the drums?
+
+That’s him. He used to jump off the stool just to reach the bass drum pedal. A few years later, he played in a Guinness World Records attempt led by Sivamani. See if you can pick out his drum. In ninth standard, he started coding on his sister’s old laptop. Back then, his friends were paying for bots to run their Discord community.
+
+One of them asked, “Why are we paying for this?” So Tarun built one. In college, he and Goutham presented a project together. That first presentation turned into a ritual. Pack a bag. Hit the road.
+
+Build through the night. Come home and do it again. Their friend Mani inspired them and shaped their hackathon journey. Tarun went for the competition. He kept going back for the people. Remember those faces?
+
+At the Hydris AI hackathon, Tarun, Goutham, Rohith, Surya and Sagar had seven problems to choose from. Why pick just one? They tried all seven. That’s Vetri Dhagumudi, the founder of Hydris, handing them the runner-up trophy. And what happened after this photo? All five of them joined Hydris.
+
+Now they’re building tools for water treatment plants. And their first job is to listen to the people who run them. Hear that recording again? You can’t pick out Tarun’s drum. But you can hear them all together.
+
+</details>
 
 ## What I've shipped
 
