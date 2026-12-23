@@ -15,7 +15,7 @@ I take products from the first sketch to the release: the interface, the Android
 
 <!-- film:start -->
 
-https://github.com/user-attachments/assets/bcc1fbe1-15cb-446d-a99e-eb0a0ff57a16
+https://github.com/user-attachments/assets/2129520d-f233-473a-8996-2d867b829890
 
 <!-- film:end -->
 
