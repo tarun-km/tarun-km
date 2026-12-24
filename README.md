@@ -88,6 +88,6 @@ I was a drummer before I was an engineer. Each column is a week, each row is a w
 
 ## Build something with me
 
-If you're working on accessibility, AI or hardware, [message me on LinkedIn](https://www.linkedin.com/in/tarun-km). To improve one of the apps, open an issue on its repo; native speakers of Indian languages and people who would use the apps are especially welcome.
+If you're working on accessibility, AI or hardware, [message me on LinkedIn](https://www.linkedin.com/in/tarun-km). If you speak an Indian language, or would use one of the apps yourself, I'd especially like to hear from you.
 
 <sub>The banner, cards and charts are drawn by [a script in this repo](./scripts/build.mjs) that redraws them every day.</sub>
